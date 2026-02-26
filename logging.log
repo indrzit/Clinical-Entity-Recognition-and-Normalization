@@ -1,0 +1,10 @@
+INFO:index:Creating new PersistendClient at /Users/indranil/hpo_db with model: all-MiniLM-L6-v2, metadata: {'hnsw:space': 'cosine'}
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:index:Query texts: ['label: Muscle weakness\ndefinition: A condition characterized by a lack of muscle strength.', "label: Proximal muscle weakness\ndefinition: A type of muscle weakness that affects the muscles closest to the body's\n  trunk.", 'label: Elevated serum creatine kinase levels\ndefinition: A laboratory finding indicating higher than normal levels of the enzyme\n  creatine kinase in the blood.'] 
+where: None include: metadatas, distances, fields=('label', 'definition', 'synonyms'), model=all-MiniLM-L6-v2
+INFO:index:Using default model
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+INFO:index:Using collection hpo with metadata:{'model': 'all-MiniLM-L6-v2', 'hnsw:space': 'cosine'}
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
